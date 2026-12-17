@@ -1,4 +1,4 @@
-# Web Scraping & Triangulação de Dados
+# Garimpando Dados Públicos de Dados
 
 
 ![Qualidade da coleta por fonte, dados simulados](imagem-qualidade.png)
@@ -13,10 +13,10 @@ Preço, sortimento e presença dos concorrentes mudam toda semana. Sem coleta es
 
 ## Método
 
-1. **Coleta** — scraping de páginas públicas com registro de data/hora e fonte
-2. **Limpeza** — padronização de nomes de produto/marca, deduplicação e validação
-3. **Triangulação** — cruzamento com outras fontes externas para confirmar o sinal
-4. **Análise** — SQL + dashboard com a leitura final e suas limitações declaradas
+1. **Coleta** . scraping de páginas públicas com registro de data/hora e fonte
+2. **Limpeza** . padronização de nomes de produto/marca, deduplicação e validação
+3. **Cruzamento de fontes** . cruzamento com outras fontes externas para confirmar o sinal
+4. **Análise** . SQL + dashboard com a leitura final e suas limitações declaradas
 
 ## Exemplo de consulta (qualidade da coleta)
 
@@ -34,4 +34,4 @@ ORDER BY dia DESC, fonte;
 
 ## O que este projeto demonstra
 
-Web scraping · qualidade de dados · SQL · triangulação de fontes · automação · leitura crítica de limitações
+Web scraping · qualidade de dados · SQL · cruzamento de fontes de fontes · automação · leitura crítica de limitações
