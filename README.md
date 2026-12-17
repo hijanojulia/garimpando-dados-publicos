@@ -1,4 +1,4 @@
-# Garimpando Dados Públicos de Dados
+# Garimpando Dados Públicos
 
 
 ![Qualidade da coleta por fonte, dados simulados](imagem-qualidade.png)
@@ -9,7 +9,7 @@ Coleta de dados públicos da web, limpeza, padronização e cruzamento com outra
 
 ## Problema
 
-Preço, sortimento e presença dos concorrentes mudam toda semana. Sem coleta estruturada, a leitura de mercado vira achismo.
+Preço de item de skincare muda toda semana e cada site mostra de um jeito. Sem organizar a coleta, comparar vira achismo.
 
 ## Método
 
@@ -34,4 +34,4 @@ ORDER BY dia DESC, fonte;
 
 ## O que este projeto demonstra
 
-Web scraping · qualidade de dados · SQL · cruzamento de fontes de fontes · automação · leitura crítica de limitações
+Web scraping · qualidade de dados · SQL · cruzamento de fontes · automação · leitura crítica de limitações
